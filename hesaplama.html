@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesaplama Aracı | HesaplaPro</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="hesaplama.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                Hesapla<span>Pro</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Menüyü aç"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="index.html#hesaplamalar" class="active">
+                    Hesaplama Araçları
+                </a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="calculator-page">
+        <div class="container">
+
+            <a href="index.html#hesaplamalar" class="back-link">
+                ← Hesaplama araçlarına dön
+            </a>
+
+            <section class="calculation-box">
+
+                <h1 id="calculatorTitle">
+                    Hesaplama Aracı
+                </h1>
+
+                <p id="calculatorDescription"></p>
+
+                <form id="calculatorForm">
+
+                    <div id="calculatorFields">
+
+                        <!-- Giriş alanları JavaScript ile oluşturulacak. -->
+
+                    </div>
+
+                    <div class="form-buttons">
+
+                        <button type="submit" class="calculate-btn">
+                            Hesapla
+                        </button>
+
+                        <button type="reset" class="reset-btn">
+                            Temizle
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <!-- Hata mesajı -->
+
+                <p class="error-message" id="errorMessage"
+                   role="alert" hidden>
+                </p>
+
+                <!-- Hesaplama sonucu -->
+
+                <div class="result-box" id="resultBox"
+                     aria-live="polite" hidden>
+
+                    <h3>Hesaplama Sonucu</h3>
+
+                    <div class="result-value" id="resultValue">
+                    </div>
+
+                </div>
+
+                <!-- Hesaplama formülü -->
+
+                <div class="formula-info" id="formulaInfo">
+
+                    <h3>Nasıl Hesaplanır?</h3>
+
+                    <p id="formulaText"></p>
+
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    Hesapla<span>Pro</span>
+                </a>
+
+                <p>
+                    Günlük hayatınızı kolaylaştıran hesaplama araçları.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Ana Sayfa</a>
+
+                <a href="index.html#hesaplamalar">
+                    Hesaplama Araçları
+                </a>
+
+                <a href="hakkimizda.html">
+                    Hakkımızda
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 HesaplaPro. Tüm hakları saklıdır.
+            </p>
+
+            <p>JavaScript Bitirme Projesi</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

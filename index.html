@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matematik, finans, sağlık ve günlük yaşam için ücretsiz hesaplama araçları.">
+    <title>HesaplaPro | Hesaplama Araçları</title>  
+    <!-- **************************tittleyi sonradan değiştirmeyi unutma****************************************** -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                Hesapla<span>Pro</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Menüyü aç"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <a href="index.html" class="active">Ana Sayfa</a>
+                <a href="#hesaplamalar">Hesaplama Araçları</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <span class="hero-badge">
+                    20 Farklı Hesaplama Aracı
+                </span>
+
+                <h1>İhtiyacınız Olan Tüm<br>
+                    <span>Hesaplamalar Tek Yerde.</span>
+                </h1>
+
+                <p>
+                    Matematikten finansa, sağlıktan günlük yaşama
+                    kadar ihtiyaç duyduğunuz hesaplamaları
+                    kolayca gerçekleştirin.
+                </p>
+
+                <div class="search-box">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Hesaplama aracı ara..."
+                        aria-label="Hesaplama aracı ara">
+                </div>
+
+                <div class="hero-features">
+                    <span>✓ Ücretsiz</span>
+                    <span>✓ Hızlı</span>
+                    <span>✓ Mobil Uyumlu</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="calculators-section" id="hesaplamalar">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Hesaplama Araçları</h2>
+                    <p>İhtiyacınıza uygun hesaplama aracını seçin.</p>
+                </div>
+
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">
+                        Tümü
+                    </button>
+
+                    <button class="filter-btn" data-category="matematik">
+                        Matematik
+                    </button>
+
+                    <button class="filter-btn" data-category="finans">
+                        Finans
+                    </button>
+
+                    <button class="filter-btn" data-category="saglik">
+                        Sağlık
+                    </button>
+
+                    <button class="filter-btn" data-category="gunluk">
+                        Günlük Yaşam
+                    </button>
+
+                    <button class="filter-btn" data-category="donusum">
+                        Birim Dönüşümleri
+                    </button>
+                </div>
+
+                <div class="calculator-grid" id="calculatorGrid">
+
+                    <!-- Hesaplama araçları JavaScript ile oluşturulacaktır. -->
+
+                </div>
+
+                <div id="noResults" class="no-results" hidden>
+                    <h3>Sonuç bulunamadı.</h3>
+                    <p>Farklı bir kelime ile tekrar arama yapabilirsiniz.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Neden HesaplaPro?</h2>
+                    <p>Hesaplamalarınızı kolaylaştırmak için geliştirildi.</p>
+                </div>
+
+                <div class="info-grid">
+
+                    <article class="info-card">
+                        <span class="info-icon">⚡</span>
+                        <h3>Hızlı Hesaplama</h3>
+                        <p>
+                            JavaScript altyapısı sayesinde sonuçlarınızı
+                            anında görüntüleyin.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-icon">📱</span>
+                        <h3>Mobil Uyumlu</h3>
+                        <p>
+                            Telefon, tablet ve bilgisayar üzerinden
+                            kolayca kullanın.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-icon">🔒</span>
+                        <h3>Gizlilik</h3>
+                        <p>
+                            Hesaplamalar doğrudan tarayıcınızda
+                            gerçekleştirilir.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="index.html" class="logo">
+                    Hesapla<span>Pro</span>
+                </a>
+                <p>Günlük hayatınızı kolaylaştıran hesaplama araçları.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="#hesaplamalar">Hesaplama Araçları</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 HesaplaPro. Tüm hakları saklıdır.
+            </p>
+            <p>JavaScript Bitirme Projesi</p>
+        </div>
+    </footer>
+
+</body>
+</html>
